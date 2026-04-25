@@ -7,7 +7,7 @@ This project is a simple website created using HTML, CSS, and JavaScript.
 It is designed to demonstrate basic web development skills and structure.
 
 ## 🚀 Live Demo
-👉 https://your-project-url.com
+👉 https://animation.com
 
 ## 🛠️ Technologies Used
 - HTML5
